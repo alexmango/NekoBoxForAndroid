@@ -46,7 +46,7 @@ object PackageCache {
         installedPackages = rawPackageInfo.filter {
             when (it.packageName) {
                 "android" -> true
-                else -> it.requestedPermissions?.contains(Manifest.permission.INTERNET) == true
+                else ->  true
             }
         }.associateBy { it.packageName }
 
